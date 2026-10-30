@@ -1,0 +1,3 @@
+-- UNBOXD · Schema (Tim)
+-- Reihenfolge: zuerst Tabellen ohne Fremdschlüssel, dann die mit.
+-- Thema, Budgetstufe, Seltenheit, Kunde -> Produkt -> Bestellung -> Box_Inhalt
