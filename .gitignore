@@ -1,0 +1,5 @@
+.DS_Store
+.idea/
+.vscode/
+web/includes/config.php
+*.log
