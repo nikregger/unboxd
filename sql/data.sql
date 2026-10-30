@@ -1,2 +1,0 @@
--- UNBOXD · Testdaten (Lorik)
--- Ziel: > 50 Produkte mit Bild, verteilt auf 6 Themen
