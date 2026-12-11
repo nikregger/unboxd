@@ -10,10 +10,12 @@
 <header>
   <a href="index.php"><img src="img/logo.png" alt="UNBOXD Logo"></a>
   <nav>
-    <a href="index.php">Start</a>
+    <a href="index.php">Übersicht</a>
     <a href="produkte.php">Produkte</a>
-    <a href="bestellungen.php">Bestellungen</a>
     <a href="kunden.php">Kunden</a>
+    <a href="bestellungen.php">Bestellungen</a>
+    <a href="stammdaten.php">Stammdaten</a>
+    <a class="btn" href="bestellen.php">Box bestellen</a>
   </nav>
 </header>
 <main>
