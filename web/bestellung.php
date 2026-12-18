@@ -64,6 +64,8 @@ $neu = isset($_GET['neu']);
   Status: <?= h($bestellung['status']) ?>
 </p>
 
+<h2>Inhalt der Box</h2>
+
 <div class="produkte<?= $neu ? ' reveal' : '' ?>">
   <?php foreach ($inhalt as $i => $p): ?>
     <div class="karte drop-<?= strtolower($p['seltenheit']) ?>" style="--nr: <?= $i ?>">
